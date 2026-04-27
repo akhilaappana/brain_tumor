@@ -1,0 +1,3 @@
+user_id,image_path,result,confidence,date
+1,static/uploads\30_test.jpg,meningioma_tumor,99.51999664,3/26/2026 20:06
+1,static/uploads\31_test.jpg,meningioma_tumor,99.5199966430664,2026-03-26 20:13

@@ -1,0 +1,23 @@
+<h2>Your Upload History</h2>
+
+<table border="1">
+
+<tr>
+<th>Image</th>
+<th>Result</th>
+<th>Confidence</th>
+<th>Date</th>
+</tr>
+
+{% for row in data %}
+
+<tr>
+<td><img src="{{row[0]}}" width="120"></td>
+<td>{{row[1]}}</td>
+<td>{{row[2]}}%</td>
+<td>{{row[3]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Register</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+/* NAVBAR */
+
+.navbar{
+padding:18px 60px;
+border-bottom:1px solid #eee;
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:22px;
+}
+
+/* HERO SECTION */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding:60px 8%;
+}
+
+/* TEXT SECTION */
+
+.hero-left h1{
+font-size:clamp(40px,5vw,70px);
+font-weight:800;
+line-height:1.2;
+}
+
+.hero-left span{
+color:#666;
+}
+
+.hero-left p{
+margin-top:20px;
+font-size:17px;
+color:#555;
+line-height:1.7;
+max-width:520px;
+}
+
+/* IMAGE */
+
+.hero-img{
+width:90%;
+max-width:650px;
+height:auto;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.hero-img:hover{
+transform:scale(1.05);
+}
+
+/* REGISTER FORM */
+
+.register-box{
+margin-top:30px;
+max-width:350px;
+}
+
+.register-box input{
+height:45px;
+margin-bottom:12px;
+border-radius:6px;
+}
+
+.register-btn{
+height:45px;
+background:black;
+color:white;
+border:none;
+border-radius:6px;
+font-weight:600;
+transition:0.3s;
+}
+
+.register-btn:hover{
+background:#333;
+transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:40px;
+}
+
+.hero-left p{
+margin:auto;
+}
+
+.register-box{
+margin:auto;
+margin-top:30px;
+}
+
+.hero-img{
+margin-top:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+<a class="navbar-brand">🧠 Brain Tumor Detection System</a>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero container-fluid">
+
+<div class="row align-items-center w-100">
+
+<!-- LEFT CONTENT -->
+
+<div class="col-lg-6 hero-left">
+
+<h1>
+Brain Tumor <span>Portal</span>
+</h1>
+
+<p>
+
+The Brain Tumor Portal provides a centralized web platform where users
+can securely register, manage accounts, and access brain MRI analysis
+services. The system simplifies medical image management and provides
+an organized environment for handling diagnostic information.
+
+</p>
+
+<!-- REGISTER FORM -->
+
+<div class="register-box">
+
+<form method="POST">
+
+<input type="text" name="name" class="form-control" placeholder="Full Name" required>
+
+<input type="email" name="email" class="form-control" placeholder="Email Address" required>
+
+<input type="password" name="password" class="form-control" placeholder="Password" required>
+
+<button class="register-btn w-100">
+Create Account
+</button>
+
+</form>
+
+<p class="mt-2">
+Already have an account? <a href="/login">Login</a>
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT IMAGE -->
+
+<div class="col-lg-6 d-flex justify-content-center align-items-center">
+
+<img src="https://images.unsplash.com/photo-1559757175-5700dde675bc"
+class="hero-img">
+
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ERROR POPUP -->
+
+{% if error %}
+
+<div class="modal fade" id="errorModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Registration Error</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>{{error}}</p>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-dark" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+{% endif %}
+
+{% if error %}
+<script>
+
+var myModal = new bootstrap.Modal(document.getElementById('errorModal'));
+myModal.show();
+
+</script>
+{% endif %}
+</body>
+</html>

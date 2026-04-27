@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Brain Tumor Analysis Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+/* NAVBAR */
+
+.navbar{
+padding:18px 60px;
+border-bottom:1px solid #eee;
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:22px;
+}
+
+/* HERO SECTION */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding:60px 8%;
+}
+/* LEFT SIDE */
+
+.hero-left h1{
+font-size:64px;
+font-weight:800;
+line-height:1.2;
+}
+
+.hero-left span{
+color:#666;
+}
+
+.hero-left p{
+margin-top:25px;
+font-size:17px;
+color:#555;
+line-height:1.7;
+}
+
+/* IMAGE */
+
+.hero-img{
+width:100%;
+max-width:500px;
+height:auto;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.hero-img:hover{
+transform:scale(1.05);
+}
+
+/* LOGIN */
+
+.login-box{
+margin-top:30px;
+max-width:320px;
+}
+
+.login-box input{
+height:45px;
+margin-bottom:12px;
+border-radius:6px;
+}
+
+.login-btn{
+height:45px;
+background:black;
+color:white;
+border:none;
+border-radius:6px;
+font-weight:600;
+transition:0.3s;
+}
+
+.login-btn:hover{
+background:#333;
+transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:40px;
+}
+
+.hero-left h1{
+font-size:42px;
+}
+
+.hero-left{
+max-width:100%;
+}
+
+.hero-img{
+margin-top:40px;
+}
+
+.login-box{
+margin:auto;
+margin-top:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<a class="navbar-brand">🧠 Brain Tumor Detection System</a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<div class="hero container-fluid">
+
+<div class="row align-items-center w-100">
+
+<!-- LEFT -->
+
+<div class="col-lg-6 hero-left">
+
+<h1>
+Brain Tumor <span>Analysis Portal</span>
+</h1>
+
+
+<p>
+
+Welcome to the Brain Tumor Analysis Portal, an online platform designed to assist
+medical professionals and users in analyzing brain MRI scans efficiently. This
+website provides an accessible interface where users can securely log in,
+upload MRI images, and obtain automated analysis results.
+
+The platform aims to simplify the diagnostic process by organizing scan
+information, assisting in image evaluation, and presenting results in a clear
+and structured manner. By combining medical imaging technology with an easy-to-use
+web interface, the system helps improve accessibility, efficiency, and digital
+healthcare support.
+
+
+
+</p>
+
+
+<div class="login-box">
+{% if error %}
+<div class="alert alert-danger">
+{{error}}
+</div>
+{% endif %}
+<form method="POST">
+
+<input type="email" name="email" class="form-control" placeholder="Email Address">
+
+<input type="password" name="password" class="form-control" placeholder="Password">
+
+<button class="login-btn w-100">
+Login
+</button>
+
+</form>
+
+<p class="mt-2">
+New user? <a href="/register">Register</a>
+</p>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT -->
+
+<div class="col-lg-6 text-center">
+
+<img src="https://images.unsplash.com/photo-1559757175-5700dde675bc"
+class="hero-img">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
