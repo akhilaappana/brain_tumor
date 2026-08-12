@@ -1,25 +1,11 @@
+# Deep learning models
 model.keras
-*.keras
-*.h5
-
-__pycache__/
-*.pyc
-
-dataset/
-datasets/
-
-.env
-.vscode/
-# Deep learning model
 *.keras
 *.h5
 *.pth
 *.pt
 *.ckpt
 
-model.keras
-*.keras
-*.h5
 # Dataset
 dataset/
 datasets/
@@ -37,5 +23,5 @@ venv/
 .vscode/
 .idea/
 
-# Environment/secrets
+# Environment
 .env
