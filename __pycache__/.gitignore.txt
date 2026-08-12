@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# ML/DL models
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+
+# Data
+data/
+datasets/
+*.csv
+
+# Logs
+*.log
+
+# OS files
+.DS_Store

@@ -1,0 +1,26 @@
+# Deep learning model
+*.keras
+*.h5
+*.pth
+*.pt
+*.ckpt
+
+# Dataset
+dataset/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment/secrets
+.env
